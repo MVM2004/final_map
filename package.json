@@ -1,0 +1,24 @@
+{
+  "name": "offline-maps-system",
+  "version": "1.0.0",
+  "description": "Complete offline mapping system with routing and navigation",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm start",
+    "dev-backend": "cd backend && npm run dev",
+    "build-frontend": "cd frontend && npm run build",
+    "clean": "rm -rf backend/node_modules frontend/node_modules backend/maps.db",
+    "reset-db": "rm -rf backend/maps.db"
+  },
+  "keywords": [
+    "maps",
+    "offline",
+    "routing",
+    "navigation",
+    "leaflet",
+    "openstreetmap"
+  ],
+  "author": "",
+  "license": "MIT"
+}
